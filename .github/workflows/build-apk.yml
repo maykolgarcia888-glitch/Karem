@@ -8,8 +8,7 @@ jobs:
       - name: Descomprimir proyecto
         run: |
           mkdir -p proyecto
-          unzip -o "$(ls *v16*.zip | head -1)" -d proyecto
-          ls -R v16ad -50
+          unzip -o karem16.zip -d proyecto
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
